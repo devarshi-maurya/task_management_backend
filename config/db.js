@@ -9,6 +9,7 @@ const connectDB = async () => {
     console.error("MongoDB Connection Error:", error.message);
     process.exit(1);
   }
+  console.log("new line added");
 };
 
 module.exports = connectDB;
