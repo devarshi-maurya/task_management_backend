@@ -11,7 +11,8 @@ const connectDB = async () => {
   }
   console.log("new line added");
   console.log("new second line added with ( conflict example) extra text called conflict.");
-  console.log("new second line added with extra text but here is the point");
+  console.log("new second line added with extra text but here is the point"); 
+  console.log("new line added");
 };
 
 module.exports = connectDB;
