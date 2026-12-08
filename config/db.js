@@ -10,7 +10,7 @@ const connectDB = async () => {
     process.exit(1);
   }
   console.log("new line added");
-  console.log("new second line added with extra text called conflict.");
+  console.log("new second line added with ( conflict example) extra text called conflict.");
 };
 
 module.exports = connectDB;
