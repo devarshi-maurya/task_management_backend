@@ -10,6 +10,7 @@ const connectDB = async () => {
     process.exit(1);
   }
   console.log("new line added");
+  console.log("new second line added");
 };
 
 module.exports = connectDB;
