@@ -14,6 +14,7 @@ const connectDB = async () => {
   console.log("new second line added with extra text but here is the point"); 
   console.log("new line added");
     console.log("line 2");
+    console.log("line 4");  
 };
 
 module.exports = connectDB;
